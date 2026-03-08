@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ceará das Bebidas | Distribuidora Oficial</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-conteudo">
+            <img src="logo-ceara.png" alt="Logo Ceará das Bebidas" class="logo-principal">
+            <h1>Ceará das Bebidas</h1>
+            <p>O gelo mais rápido e o preço mais baixo da Serra!</p>
+            
+            <nav class="botoes-chamada">
+                <a href="https://wa.me/5527999591091" class="btn btn-whats" target="_blank">WhatsApp</a>
+                <a href="https://instagram.com/" class="btn btn-insta" target="_blank">Instagram</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="container checkout-section">
+        <div class="endereco-box">
+            <h3>📍 Local de Entrega</h3>
+            <p>Informe onde entregamos seu pedido:</p>
+            <input type="text" id="endereco-cliente" placeholder="Rua, Número, Bairro e Referência" class="input-endereco">
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="cardapio">
+            <h2 class="titulo-secao">Nosso Cardápio</h2>
+            
+            <div class="grid-produtos">
+                <article class="card">
+                    <img src="https://placehold.co/300x300/orange/white?text=Cerveja+Lata" alt="Cerveja">
+                    <div class="card-info">
+                        <h3>Cerveja Lata (Pack)</h3>
+                        <p>Skol ou Brahma 350ml - 12 unidades</p>
+                        <span class="preco">R$ 38,90</span>
+                        <button class="btn-comprar" onclick="validarEPedir('Cerveja Lata (Pack)', '38,90')">Pedir Agora</button>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://placehold.co/300x300/red/white?text=Combo+Vodka" alt="Combo">
+                    <div class="card-info">
+                        <h3>Combo Galera</h3>
+                        <p>1 Vodka + 1 Suco 1L + Gelo de Coco</p>
+                        <span class="preco">R$ 55,00</span>
+                        <button class="btn-comprar" onclick="validarEPedir('Combo Galera', '55,00')">Pedir Agora</button>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://placehold.co/300x300/blue/white?text=Refrigerante" alt="Refrigerante">
+                    <div class="card-info">
+                        <h3>Refrigerante 2L</h3>
+                        <p>Coca-Cola bem gelada</p>
+                        <span class="preco">R$ 11,50</span>
+                        <button class="btn-comprar" onclick="validarEPedir('Refrigerante 2L', '11,50')">Pedir Agora</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Ceará das Bebidas. Todos os direitos reservados.</p>
+            <p class="autor">Desenvolvido por: <strong>Wagner Nascimento Chaves</strong></p>
+            <small>Tecnólogo em Análise e Desenvolvimento de Sistemas</small>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
